@@ -1,29 +1,25 @@
-<h1 align="center">Hi 👋, I'm Natzahahi</h1>
-<h3 align="center">I want to be next ELON MUSK</h3>
+<h1 align="center">Hi 👋, I'm Warapong (Natzahahi)</h1>
+<h3 align="center">3rd-year Computer Engineering @ Chulalongkorn University<br/>Data · Web · IoT</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=natzahahi&label=Profile%20views&color=0e75b6&style=flat" alt="natzahahi" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=natzahahi" alt="natzahahi" /></a> </p>
-
-- 🔭 I’m currently working on **CEDT**
-
-- 🌱 I’m currently learning **mai me loey🌱**
-
-- 🤝 I’m looking for help with **Everything**
-
-- 💬 Ask me about **^_^**
-
-- ⚡ Fun fact **I think I am FUNNY(ei ei)**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=natzahahi&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> </p>
+- 🔭 Working on: **research on socio-cultural bias in LLMs toward Thai dialect speakers**
+- 🌱 Learning: **machine learning and data analysis**
+- 🛠 **Projects:** Traffy Insight (time-to-fix predictor, Streamlit) · Smart-Desk (IoT study desk) · LO-CARB web app (React / Next.js)
+- 🌍 Also into: Geographic data · SDGs · 3D printing · Hiking
+- 🎮 Playing: VALORANT · TFT · Don't Starve Together · Honkai: Star Rail
+- 📺 Watching: That Time I Got Reincarnated as a Slime · Hunter x Hunter
+- ⚡ Fun fact: **I think I'm funny (ei ei)** 😎
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=natzahahi&show_icons=true&locale=en&layout=compact" alt="natzahahi" /></p>
+<p>
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=natzahahi&show_icons=true&locale=en" alt="natzahahi" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=natzahahi&" alt="natzahahi" /></p>
+📫 [warapong.tkh@gmail.com](mailto:warapong.tkh@gmail.com)
